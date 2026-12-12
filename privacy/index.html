@@ -11,10 +11,16 @@
 <header class="site"><a href="../">GameSetMatch</a></header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: 3 December 2026</p>
-<p class="meta">3 December 2026 — added the "Saving a place on our website" section,
+<p class="meta">Effective date: {{MERGE_DATE}}</p>
+<p class="meta">{{MERGE_DATE}} — added the "Saving a place on our website" section,
 covering the sign-up form on the GameSetMatch Athens League page, and the two
-providers behind that page.</p>
+providers behind that page. Added the "Your phone number" section: a phone
+number is now asked for at sign-up, and it is shown only to the players in your
+league group and, if you both choose to share, to a free-match opponent. The
+players list now shows your full name, level and rating points, and its
+setting is now called "Players in your city can see you". Described your league
+group's WhatsApp link, how stopped-early and no-show matches show in league
+tables, the city ranking after a match, and reports and blocks.</p>
 <p class="meta">21 September 2026 — added the "Who can see you" section describing the
 players list on the Play tab, expanded the collection table, and rewrote "What
 other players see" surface by surface.</p>
@@ -38,16 +44,32 @@ this policy, contact
     <td>You, via Sign in with Apple, Google Sign-In, or email/password (identity is managed by Firebase Authentication)</td>
   </tr>
   <tr>
+    <td>Phone number</td>
+    <td>Your mobile number. Required to sign up and to join a league. See
+    <a href="#your-phone-number">Your phone number</a></td>
+    <td>You, during sign-up, or in Profile or when you join a league if your account was made before we asked for it</td>
+  </tr>
+  <tr>
     <td>Player profile</td>
     <td>The sports you play, your self-assessed skill level per sport, your date of birth,
     your home city and the area you add (for example, "Glyfada"), your usual playing days and
-    times, your match radius, and whether players near your level can see you</td>
+    times, your match radius, and whether players in your city can see you</td>
     <td>You, during onboarding and profile edits</td>
   </tr>
   <tr>
     <td>Match activity</td>
-    <td>Availability broadcasts, match offers sent and received, scheduled matches, submitted and confirmed scores, computed skill ratings, and league participation and standings</td>
+    <td>Availability broadcasts, match offers sent and received, scheduled matches,
+    submitted and confirmed scores, how each match ended (finished, stopped early,
+    a player didn't appear, or cancelled together), computed skill ratings, league
+    participation, table points and standings, and whether you shared your phone
+    number on a free match</td>
     <td>Generated as you use the app; scores may also be submitted by your opponent</td>
+  </tr>
+  <tr>
+    <td>Reports and blocks</td>
+    <td>Which player you reported or blocked, and when; for a report, where in the
+    app you reported them from (a post, an ask, a match or the players list)</td>
+    <td>You, when you report or block another player</td>
   </tr>
   <tr>
     <td>Journal entries</td>
@@ -89,8 +111,15 @@ other photos.</p>
 <h2>Why we collect it (and the legal basis)</h2>
 <ul>
   <li><strong>To run the service</strong> — matching you with opponents, scheduling
-  matches, keeping scores and standings. Basis: performance of a contract
-  (GDPR Art. 6(1)(b)).</li>
+  matches, keeping scores and standings, and showing your phone number to the
+  players in your league group so that you can arrange your matches. Basis:
+  performance of a contract (GDPR Art. 6(1)(b)).</li>
+  <li><strong>To share your number on a free match</strong> — only when you tap
+  <em>Share your number</em> on that match. Basis: consent (Art. 6(1)(a)); you
+  can stop sharing until the match starts.</li>
+  <li><strong>To keep players safe</strong> — keeping reports about other
+  players so that we can act on them. Basis: legitimate interest (Art. 6(1)(f))
+  in the safety of players who meet in person.</li>
   <li><strong>To fix and improve the app</strong> — crash reporting and usage
   analytics. Basis: legitimate interest (Art. 6(1)(f)) in providing a working,
   improving product.</li>
@@ -105,8 +134,9 @@ other photos.</p>
 <p>GSM is a social matchmaking app, so parts of your profile are visible to
 other signed-in players by design. What is shown depends on where:</p>
 <ul>
-  <li><strong>The players list</strong> — your first name, level, area and usual
-  times, only while <em>Players near your level can see you</em> is on (see
+  <li><strong>The players list</strong> — your full name, your level, your rating
+  points for that sport, your area and your usual times, only while <em>Players
+  in your city can see you</em> is on (see
   <a href="#who-can-see-you">Who can see you</a>).</li>
   <li><strong>A post that you want to play</strong> — your first name, your level,
   the sport, the time you want to play, your court if you have one or your area if
@@ -114,30 +144,52 @@ other signed-in players by design. What is shown depends on where:</p>
   every signed-in GSM player, in any city, whether or not you are on the players
   list; withdrawing the post removes it.</li>
   <li><strong>Asks and matches</strong> — the players you ask or play with or
-  against see the name you set and your level, and the result once the match is
-  scored.</li>
-  <li><strong>Leagues</strong> — if you join a league, its standings and fixtures
-  show your name, results and position to other players.</li>
+  against see the name you set and your rating points for that sport, and the
+  result once the match is scored, including how it ended (for example, stopped
+  early, or that one of you didn't appear). A player you ask also sees your area
+  and how many matches you have played on GSM.</li>
+  <li><strong>Leagues</strong> — if you join a league, the other players in it
+  see your name, your results and your place in the standings: your table
+  points, wins, losses and matches played. A match that stopped early counts
+  there by the sets that were completed, and a player who didn't appear gets a
+  loss, so these outcomes show in the table. Once a league's groups are drawn,
+  any signed-in GSM player can also see its standings, with your first name and
+  the initial of your surname, your table points, wins, losses, matches played
+  and place.</li>
+  <li><strong>Your league group's WhatsApp link</strong> — once the groups are
+  drawn, the players in your group, and nobody else, see a link to that group's
+  WhatsApp group while the league is running. Joining it is up to you; if you
+  join, WhatsApp shows your number to the other members, as it does in any
+  WhatsApp group.</li>
+  <li><strong>Your phone number</strong> — only to the players in your league
+  group and, if you both choose to share, to the other player of a free match.
+  See <a href="#your-phone-number">Your phone number</a>.</li>
   <li><strong>Search by name</strong> — a player looking for a doubles partner for
   a league can find you by typing the start of your name, whatever your settings,
   and sees your name and your rating points for that sport.</li>
 </ul>
 <p>Your email address, sign-in method, date of birth and match radius are never
-shown to other players.</p>
+shown to other players. Your phone number is never shown anywhere other than
+the two places described in <a href="#your-phone-number">Your phone number</a>.</p>
 
 <h2 id="who-can-see-you">Who can see you</h2>
 <p>The Play tab has a list of players, starting with those near your level, so
 that players can ask each other to play. Whether you are on that list is
-controlled by one setting in the app, <strong>Players near your level can see
-you</strong>. It is on by default when you sign up, and you can turn it off at
-any time in Profile.</p>
-<p>When it is on, your entry in that list is exactly four things: your first
-name (the first word of the name on your profile), your level, your area and
-your usual times — the last two once you have added them to your profile — and
-nothing else. It is shown to other signed-in GSM players in your city who play
-the same sport, so they can ask you to play. No surname, phone number, photo,
-location from your device, distance or rating points are shown. You appear
-under each sport you play, so the list also shows that you play it.</p>
+controlled by one setting in the app, <strong>Players in your city can see
+you</strong> (the app names your city, for example "Players in Athens can see
+you"). It is on by default when you sign up, and you can turn it off at any
+time in Profile.</p>
+<p>When it is on, your entry in that list is exactly five things: your full
+name (the name on your profile), your level, your rating points for that sport,
+your area and your usual times — the last two once you have added them to your
+profile — and nothing else. It is shown to other signed-in GSM players in your
+city who play the same sport, so they can ask you to play. No phone number,
+photo, location from your device or distance are shown. You appear under each
+sport you play, so the list also shows that you play it.</p>
+<p>While the setting is on, you can also appear in the short city ranking that
+another tennis player sees after a rated match: your first name, your rating
+points and your place among the players in your city. It is shown only once
+enough players in the city are ranked.</p>
 <p>The list is shown to every signed-in player in your city who plays that
 sport, not only to players near your level: a player who has no one near their
 own level is shown everyone in your city for that sport.</p>
@@ -149,10 +201,62 @@ that, the setting is in Profile at any time.</p>
 <p>Turning the setting off removes you from the list immediately: the list is
 built afresh each time it loads and from that moment no longer includes
 you.</p>
-<p>This setting covers the list only. Other ways players can see you — your own
-posts, asks and matches, leagues, and search by name — are described above in
+<p>This setting covers the list and the city ranking only. Other ways players
+can see you — your own posts, asks and matches, leagues, search by name and your
+phone number — are described above in
 <a href="#what-other-players-see">What other players see</a>, and they do not
 depend on this setting.</p>
+
+<h2 id="your-phone-number">Your phone number</h2>
+<p>There is no chat in the app, so players arrange their matches by phone. You
+give us your mobile number when you sign up. If your account was made before we
+asked for one, the app asks for it before you join a league. We check only that
+it looks like a phone number; we do not send a code to it. You can change your
+number in Profile, but you cannot remove it, because league play needs one.
+Deleting your account removes it.</p>
+<p>Your number is shown in two cases only:</p>
+<ul>
+  <li><strong>Your league group.</strong> Once a league's groups are drawn, the
+  other players in your group see your number, and you see theirs, so that you
+  can arrange your matches. For each of them it is shown while your match is
+  unplayed and the league is running, and after a result is logged until the
+  result is confirmed, for at most 7 days from when it was first logged. In a
+  doubles league the same applies to every player of the teams in your
+  group.</li>
+  <li><strong>A free match.</strong> On a match you agree outside a league,
+  either of you can tap <em>Share your number</em>. Your number is shown to that
+  match's other player only once you have both shared, and only for that match.
+  You can stop sharing until the match starts; a number shared after the start
+  cannot be withdrawn. It stops being shown when the result is settled or the
+  match is cancelled, and in any case 7 days after the match was due to
+  end.</li>
+</ul>
+<p>Nobody else sees it: not players nearby, the players list, posts, league
+standings or notifications. A block, in either direction, stops both numbers
+being shown, and after an unblock a free-match number has to be shared again.
+If either account is deleted, the number stops being shown.</p>
+<p>For your league group, the legal basis is performance of our contract with
+you (GDPR Art. 6(1)(b)): arranging matches between players is the service, and
+the app has no other way to put you in touch. On a free match it is your
+consent (Art. 6(1)(a)), which you give for that match by tapping <em>Share your
+number</em>.</p>
+<p>Your league group also has its own WhatsApp group. Once the groups are
+drawn, we show a link to it only to the players in that group, and only while
+the league is running. Joining is your own choice, made in WhatsApp; WhatsApp
+then shows your number to the other members of that group, and theirs to
+you.</p>
+
+<h2 id="reports-and-blocks">Reports and blocks</h2>
+<p>You can report or block another player. The player you report is never
+told. We review new reports every day, within 24 hours. A block hides the two
+of you from each other's posts, asks and players list; it does not change
+league play.</p>
+<p>We keep reports for 24 months and then delete them. If you delete your
+account, reports you made are kept for the rest of that period with your
+account replaced by "deleted" (pseudonymised, not anonymous), and reports about
+a deleted account are kept for the same period. Blocks are deleted with your
+account. The legal basis is our legitimate interest in the safety of players
+who meet in person (GDPR Art. 6(1)(f)).</p>
 
 <h2 id="pre-registration">Saving a place on our website</h2>
 <p>The GameSetMatch Athens League page
@@ -241,7 +345,9 @@ providers, acting on our instructions:</p>
 </ul>
 
 <h2>How long we keep it</h2>
-<p>Account and profile data are kept while your account exists. Match results
+<p>Account and profile data, including your phone number, are kept while your
+account exists. Reports are kept as described in
+<a href="#reports-and-blocks">Reports and blocks</a>. Match results
 feed other players' ratings and league standings, so after account deletion,
 results may be retained in a form no longer linked to you. Crash and analytics
 data are retained on Google's standard schedules (roughly 90 days for crash
